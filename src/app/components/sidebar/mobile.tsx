@@ -21,7 +21,7 @@ export default function MobileSidebar() {
                     </div>
                     <Link href="/" className="flex justify-start items-center gap-3 cursor-pointer w-full h-full" >
                         <Image src="/logo.png" alt="logo" width={100} height={100} className="w-full h-full" />
-                        <Image src="/Optimal.png" alt="logo" width={100} height={100} className="w-full h-full" />
+                        <Image src="/Optimal.png" alt="logo" width={100} height={100} className="w-full h-full" /> 
                     </Link>
                 </div>
                 <button className=" bg-transparent text-black border-none rounded-full hover:rounded-full overlay-close lg:hidden" aria-label="Close" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-sidebar" data-overlay="#mobile-sidebar">
